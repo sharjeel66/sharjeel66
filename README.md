@@ -4,7 +4,7 @@ Software developer from Pakistan. I build products end to end: web, Android, the
 
 #### 🔨 Building now
 
-**[Habits](https://habits.sharjeelasif.com)**: a habit tracker I use every day on my phone and in the browser.
+**[Habits](https://habitspen.com)**: a habit tracker I use every day on my phone and in the browser.
 
 - Next.js + React web app and a Flutter Android app that works fully offline and syncs when it's back online
 - FastAPI + PostgreSQL backend, running in Docker on my own VPS
